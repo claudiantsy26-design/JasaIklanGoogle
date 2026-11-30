@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/"
+  to = "/desainn.html"
+  status = 200
+
+[[headers]]
+  for = "/desainn.jsx"
+  [headers.values]
+    Content-Type = "text/javascript; charset=utf-8"
